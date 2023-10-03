@@ -1,4 +1,4 @@
-Welcome to IPCA'S RESIDENCE
+Welcome to IPCA'S RESIDENCE!
 
 # IPCA'S RESIDENCE
 
@@ -6,4 +6,6 @@ The goal of this project is to develope a software solution, the main focus will
 
 ![b-cric-e1659108226625](https://github.com/joao10castro/repo_T09/assets/73717939/8171e44a-e58b-402b-b949-bf65dcce9cc2)
 
+It will consist on 7 sprints:
 
+* Sprint 01 -
