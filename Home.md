@@ -9,5 +9,5 @@ The goal of this project is to develope a software solution, the main focus will
 It will consist on 7 sprints:
 
 * Sprint 01 - [Project Vision](https://github.com/joao10castro/repo_T09/wiki/SP01.ProjectVision)
-* Sprint 02 - [Business Definition](
+* Sprint 02 - [Business Definition](https://github.com/joao10castro/repo_T09/wiki/SP02.BusinessDefinition)
 
