@@ -11,5 +11,6 @@ It will consist on 7 sprints:
 * Sprint 01 - [Project Vision](https://github.com/joao10castro/repo_T09/wiki/SP01.ProjectVision)
 * Sprint 02 - [Business Definition](https://github.com/joao10castro/repo_T09/wiki/SP02.BusinessDefinition)
 * Sprint 03 - [Requirements](https://github.com/joao10castro/repo_T09/wiki/SP03.Requirements)
+* Sprint 04 - [Project Planning](https://github.com/joao10castro/repo_T09/wiki/SP04.ProjectPlan)
 
 
