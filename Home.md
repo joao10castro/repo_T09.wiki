@@ -14,5 +14,6 @@ It will consist on 7 sprints:
 * Sprint 04 - [Project Planning](https://github.com/joao10castro/repo_T09/wiki/SP04.ProjectPlan)
 * Sprint 05 - [Sprint Development](https://github.com/joao10castro/repo_T09/wiki/SP05.SprintDev)
 * Sprint 06 - [Sprint Development](https://github.com/joao10castro/repo_T09/wiki/SP06.SprintDev)
+* Sprint 07 - [Sprint Development](https://github.com/joao10castro/repo_T09/wiki/SP07.SprintDev)
 
 
